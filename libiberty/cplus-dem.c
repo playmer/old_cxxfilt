@@ -4944,7 +4944,10 @@ Usage: %s [-_] [-n] [--strip-underscores] [--no-strip-underscores] \n",
 char mbuffer[MBUF_SIZE];
 
 /* Defined in the automatically-generated underscore.c.  */
-extern int prepends_underscore;
+//extern int prepends_underscore;
+
+// We can hardcode this, but I don't know which the PS2 mangler uses.
+int prepends_underscore = 1;
 
 int strip_underscore = 0;
 
