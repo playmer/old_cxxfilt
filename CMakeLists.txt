@@ -8,6 +8,10 @@ target_compile_definitions(cxxfilt PRIVATE -DHAVE_STDLIB_H -DHAVE_STRING_H -DMAI
 
 target_include_directories(cxxfilt PUBLIC include)
 
+if(WIN32)
+    target_include_directories(cxxfilt PUBLIC include/win)
+endif()
+
 target_sources(cxxfilt
 PUBLIC
     libiberty/cplus-dem.c
